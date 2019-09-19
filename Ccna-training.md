@@ -1,0 +1,1 @@
+[https://tscer.org/ccna-certified-network-administrator/](https://tscer.org/ccna-certified-network-administrator/)
